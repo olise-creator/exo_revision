@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caillou-Câlin</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Ajouter Bootstrap et index.js -->
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-riviere mb-4">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Caillou-Câlin</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Cailloux</a></li>
+            <li class="nav-item"><a class="nav-link" href="adoptants.html">Adoptants</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container pb-5">
+    <h1 class="mb-4">Adoptez un caillou de compagnie</h1>
+
+    <form class="row g-3 mb-4" aria-label="Filtres">
+      <div class="col-12 col-md-4">
+        <label for="filtre-temperament" class="form-label">Tempérament</label>
+        <select id="filtre-temperament" class="form-select">
+          <option value="">Tous</option>
+        </select>
+      </div>
+      <div class="col-12 col-md-4">
+        <label for="tri" class="form-label">Trier par</label>
+        <select id="tri" class="form-select">
+          <option value="nom">Nom</option>
+          <option value="poids">Poids</option>
+        </select>
+      </div>
+      <div class="col-12 col-md-4 d-flex align-items-end">
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="filtre-favoris">
+          <label class="form-check-label" for="filtre-favoris">Coups de cœur seulement</label>
+        </div>
+      </div>
+    </form>
+
+    <div id="message"></div>
+
+    <!-- Les cartes sont créées par JavaScript (js/index.js) -->
+    <!-- TODO F1 : 1 carte par rangée sur mobile, 2 dès sm, 3 dès lg -->
+    <ul id="liste-cailloux" class="row g-4 list-unstyled"></ul>
+
+    <nav class="mt-4" aria-label="Pagination">
+      <ul id="pagination" class="pagination justify-content-center flex-wrap"></ul>
+    </nav>
+  </main>
+
+  <!-- Panneau de droite : fiche d'un caillou -->
+  <aside class="offcanvas offcanvas-end" tabindex="-1" id="panneau" aria-labelledby="panneau-nom">
+    <div class="offcanvas-header bg-riviere text-white">
+      <h2 class="offcanvas-title h4" id="panneau-nom"></h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fermer la fiche"></button>
+    </div>
+    <div class="offcanvas-body">
+      <dl class="row">
+        <dt class="col-6">Tempérament</dt>
+        <dd class="col-6" id="panneau-temperament"></dd>
+        <dt class="col-6">Poids</dt>
+        <dd class="col-6" id="panneau-poids"></dd>
+        <dt class="col-6">Certificat</dt>
+        <dd class="col-6" id="panneau-certificat"></dd>
+        <dt class="col-6">Date d'adoption</dt>
+        <dd class="col-6" id="panneau-date"></dd>
+      </dl>
+
+      <h3 class="h5">Adoption</h3>
+      <form id="form-adoption">
+        <label for="choix-adoptant" class="form-label">Adoptant</label>
+        <select id="choix-adoptant" class="form-select mb-2" required></select>
+        <button type="submit" class="btn btn-corail w-100">Adopter</button>
+      </form>
+      <div id="zone-adopte" class="d-none">
+        <p>Adopté par <strong id="nom-adoptant"></strong>.</p>
+        <button type="button" class="btn btn-outline-dark w-100" data-bs-dismiss="offcanvas">Fermer</button>
+      </div>
+      <div id="erreur-adoption" class="mt-3"></div>
+    </div>
+  </aside>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  {"id": "1", "nom": "Ghislaine Rocheleau", "courriel": "ghislaine.rocheleau@exemple.ca", "codePostal": "H2X 1Y4", "poidsMax": 3000},
+  {"id": "2", "nom": "Marc-Antoine Gravel", "courriel": "ma.gravel@exemple.ca", "codePostal": "G1R 4P5", "poidsMax": 300},
+  {"id": "3", "nom": "Famille Lapierre-Caillé", "courriel": "famille.lapierre@exemple.ca", "codePostal": "J8X 3X7", "poidsMax": 4500},
+  {"id": "4", "nom": "Dre Odile Desroches", "courriel": "odile.desroches@exemple.ca", "codePostal": "J4K 2T1", "poidsMax": 1500}
+]

@@ -1,0 +1,15 @@
+[
+  {"id": "1", "nom": "Gérard", "temperament": 5, "poids": 1400, "dateAdoption": "2026-10-18T15:20:00.000Z", "certificat": "CAI-2025-0011", "adoptantId": 1},
+  {"id": "2", "nom": "Pierrette", "temperament": 4, "poids": 260, "dateAdoption": null, "certificat": "CAI-2026-0005", "adoptantId": null},
+  {"id": "3", "nom": "Sir Granit", "temperament": 3, "poids": 1850, "dateAdoption": null, "certificat": "CAI-2026-0001", "adoptantId": null},
+  {"id": "4", "nom": "Mme Ardoise", "temperament": 2, "poids": 980, "dateAdoption": "2026-08-02T13:05:00.000Z", "certificat": "CAI-2025-0006", "adoptantId": 3},
+  {"id": "5", "nom": "Roger", "temperament": 1, "poids": 2400, "dateAdoption": "2026-11-09T10:45:00.000Z", "certificat": "CAI-2025-0008", "adoptantId": 3},
+  {"id": "6", "nom": "Galette", "temperament": 2, "poids": 310, "dateAdoption": null, "certificat": "CAI-2026-0006", "adoptantId": null},
+  {"id": "7", "nom": "Gravillon", "temperament": 4, "poids": 45, "dateAdoption": null, "certificat": "CAI-2026-0007", "adoptantId": null},
+  {"id": "8", "nom": "Albert Roc", "temperament": 1, "poids": 2900, "dateAdoption": null, "certificat": "CAI-2024-0003", "adoptantId": null},
+  {"id": "9", "nom": "Bernadette", "temperament": 3, "poids": 1100, "dateAdoption": null, "certificat": "CAI-2026-0002", "adoptantId": null},
+  {"id": "10", "nom": "Caillette", "temperament": 5, "poids": 230, "dateAdoption": "2026-11-27T17:30:00.000Z", "certificat": "CAI-2025-0012", "adoptantId": 2},
+  {"id": "11", "nom": "Lady Silex", "temperament": 2, "poids": 1650, "dateAdoption": null, "certificat": "CAI-2026-0003", "adoptantId": null},
+  {"id": "12", "nom": "Pépito", "temperament": 4, "poids": 420, "dateAdoption": null, "certificat": "CAI-2026-0004", "adoptantId": null},
+  {"id": "13", "nom": "Maurice", "temperament": 5, "poids": 750, "dateAdoption": "2026-06-21T14:10:00.000Z", "certificat": "CAI-2025-0002", "adoptantId": 4}
+]

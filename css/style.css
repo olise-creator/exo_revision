@@ -1,0 +1,26 @@
+:root {
+  --riviere: #0d5c63;
+  --corail: #ef6a56;
+}
+
+body {
+  background-color: #fdf8f2;
+}
+
+.bg-riviere {
+  background-color: var(--riviere);
+}
+
+.btn-corail {
+  background-color: var(--corail);
+  color: white;
+}
+
+.btn-corail:hover {
+  background-color: #d24f3c;
+  color: white;
+}
+
+.btn-favori {
+  color: var(--corail);
+}
